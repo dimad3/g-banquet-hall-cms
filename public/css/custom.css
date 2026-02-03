@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css?family=Pacifico');
+
+@media (min-width: 768px) {
+	.customNavBar {
+		border-radius: 0px !important;
+	}
+}
+
+.customNavBar {
+	margin-bottom: 0px !important;
+	width: 100%;
+	opacity: 0.9;
+    /*position: fixed;*/
+    /*top: 25px;*/
+    /*right: 0;*/
+    z-index: 1000;
+    background: #A8AD00;
+    color: white !important;
+}
+.navbar-inverse .navbar-collapse, .navbar-inverse .navbar-form {
+	border: none;
+}
+.navbar-inverse {
+	border: none;
+}
+.navbar-inverse .navbar-nav>.active>a, .navbar-inverse .navbar-nav>.active>a:focus, .navbar-inverse .navbar-nav>.active>a:hover {
+	background: none;
+	color: #2a2a2a;
+}
+.navbar-inverse .navbar-nav>li>a:focus, .navbar-inverse .navbar-nav>li>a:hover {
+	color: #3f3f3f;
+}
+.navbar-inverse .navbar-nav>li>a {
+	color: white;
+	font-weight: bold;
+}
+.navbar-inverse .navbar-brand {
+	color: white;
+}
+
+.affix {
+    top: 0;
+    width: 100%;
+    -webkit-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+@media (min-width: 768px) {
+	.customNavBar .navbar-nav>li>a {
+	    padding-top: 25px;
+	    padding-bottom: 25px;
+	}
+}
+
+
+
+
+/*STICKY FOOTER*/
+html, body {
+  height: 100%;
+}
+.wrapper {
+  min-height: 100%;
+  height: auto !important;
+  height: 100%;
+  margin: 0 auto -30px;
+}
+.footer, .push {
+  height: 50px;
+}
+
+/*____________________________________________*/
+/*navbar social links*/
+.social_sites>a {
+	color: white;
+	padding-right: 10px; padding-left: 10px;
+}
+
+.title1 {
+	font-family: 'Pacifico', cursive !important;
+	color: #A8AD00;
+}
+.title2 {
+	font-family: 'Pacifico', cursive !important;
+	font-size: 13pt;
+	color: #858585;
+}
+
+.hr1 {
+	border-color: #a8ad00;
+}
+.menu a {
+	text-decoration-style: none;
+	color: #a2a2a2;
+}
+
+.menu a:hover {
+	color: black;
+	text-decoration-style: none;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+/*gallery*/
+.gallery img:hover {
+	cursor: pointer;
+    opacity:0.5 !important;
+}
+
+.language_snippet a {
+	color: white;
+	text-decoration-style: none;
+}
+.language_snippet a:hover {
+	text-decoration-style: none;
+	text-decoration-line: none;
+	font-weight: bold;
+	color: #b0b519;
+}
+#enlargeImageModal .modal-content {
+	webkit-box-shadow: none;
+    box-shadow: none;
+    border: none;
+}
+
+.pagination {
+    margin-top: 0;
+    margin-bottom: 0;
+}
